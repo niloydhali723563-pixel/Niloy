@@ -1,10 +1,10 @@
 services:
   - type: web
-    name: telegram-channel-password-bot
+    name: telegram-password-delivery-bot
     runtime: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: uvicorn app:api --host 0.0.0.0 --port $PORT
-    plan: free
     envVars:
       - key: BOT_TOKEN
         sync: false
